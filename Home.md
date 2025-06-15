@@ -1,5 +1,3 @@
-Com certeza! Aqui está o texto completo em formato Markdown para você copiar e colar na sua wiki do GitHub.
-
 # Invariância do Produto Escalar em Hipercubos Nasik
 
 Este projeto é uma aplicação web interativa para a geração, visualização e análise de Hipercubos Mágicos Invariantes (também conhecidos como Hipercubos de Nasik) de ordem ímpar e dimensão *n*. A ferramenta permite que os usuários explorem visualmente as propriedades desses objetos matemáticos fascinantes, com um foco especial na demonstração da propriedade de invariância do produto escalar entre seus vetores de linha e coluna.
