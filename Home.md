@@ -4,7 +4,7 @@ Este projeto é uma aplicação web interativa para a geração, visualização 
 
 A aplicação serve como uma implementação prática e visual dos conceitos explorados na dissertação de mestrado de João Helton Mendonça Gonçalves.
 
-![Image](https://github.com/user-attachments/assets/59d02d73-1790-4fdf-94f4-91b643d751c6)
+![Image](https://github.com/user-attachments/assets/d2561e8d-fabc-4693-85db-411d0de034c3)
 
 ## Funcionalidades Principais
 
@@ -34,7 +34,7 @@ Esta é a principal característica do projeto, demonstrando a tese central da d
 * **Visualizador 3D Interativo:** Renderiza uma fatia 3D do hipercubo gerado. Para dimensões maiores que 3 (como o Tesserato), sliders dinâmicos permitem ao usuário "fatiar" o hipercubo em eixos superiores (W, V, etc.) para visualizar o cubo 3D resultante. O visualizador permite rotação, panorâmica e zoom.
 * **Visualização de Matrizes:** Exibe as matrizes 2D que compõem a fatia 3D atualmente visualizada, facilitando a compreensão da estrutura interna do hipercubo.
 
-![Image](https://github.com/user-attachments/assets/d2561e8d-fabc-4693-85db-411d0de034c3)
+![Image](https://github.com/user-attachments/assets/59d02d73-1790-4fdf-94f4-91b643d751c6)
 ![Image](https://github.com/user-attachments/assets/77bbfe95-188f-4c7d-aaae-2b2cb1a5ca65)
 
 ## Base Matemática
